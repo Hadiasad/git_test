@@ -1,0 +1,2 @@
+added some text
+did it again. Just to see how "git add ." works
