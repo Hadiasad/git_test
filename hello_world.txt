@@ -1,3 +1,3 @@
-added some text
-did it again. Just to see how "git add ." works
-hello wErld!
+added some text to test git commands.
+did it again. Just to see how "git add ." works.
+hEllO
